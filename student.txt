@@ -1,0 +1,4 @@
+student management System
+ Student name;H Shanthadurga
+USN:4GW25CS039
+Department:CSE
